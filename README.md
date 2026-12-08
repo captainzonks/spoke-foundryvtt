@@ -7,8 +7,8 @@ README.md - spoke-foundryvtt module documentation
 Description: FoundryVTT virtual tabletop gaming platform Spoke module
 Author: Matt Barham
 Created: 2026-02-12
-Modified: 2026-04-21
-Version: 1.0.1
+Modified: 2026-12-07
+Version: 1.0.2
 ==============================================================================
 Document Type: Reference
 Audience: Developer
@@ -51,7 +51,7 @@ docker compose up -d
 
 | Variable              | Default                      | Description                    |
 |-----------------------|------------------------------|--------------------------------|
-| `FOUNDRYVTT_IMAGE`    | `felddy/foundryvtt:14.364.0` | Container image                |
+| `FOUNDRYVTT_IMAGE`    | `felddy/foundryvtt:14.371.0` | Container image                |
 | `FOUNDRYVTT_IP`       | `192.168.35.25`              | Static IP on troxy network     |
 | `FOUNDRYVTT_HOST`     | `foundry.${DOMAIN}`          | FoundryVTT public hostname     |
 | `FOUNDRYVTT_DATA_DIR` | `${APPDATA_DIR}/foundryvtt/data` | Persistent data directory  |
